@@ -1,0 +1,6 @@
+{
+  "name": "AquaHarvest Farms & Aquaculture Portal",
+  "description": "Commercial fish farming, premium catfish & tilapia supply, fingerlings hatchery, pond construction, and comprehensive aquaculture consultancy services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

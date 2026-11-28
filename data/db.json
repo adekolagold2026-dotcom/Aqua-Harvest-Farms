@@ -1,0 +1,495 @@
+{
+  "settings": {
+    "businessName": "Flying Tesla Car",
+    "tagline": "Quality Fish. Sustainable Farming. Reliable Supply.",
+    "location": "Lagos & Ogun State, Nigeria",
+    "farmAddress": "Plot 12, Agro-Industrial Estate, Epe Expressway, Lagos / Sagamu Farm Hub, Ogun State",
+    "phone": "08038594959",
+    "whatsappNumber": "08038594959",
+    "email": "golden@gmail.com",
+    "operatingHours": "Monday – Saturday: 7:00 AM – 6:00 PM (Hatchery hotline 24/7)",
+    "currencySymbol": "₦",
+    "currencyCode": "NGN",
+    "enableOnlineCheckout": true,
+    "paystackPublicKey": "pk_test_sample_paystack_key_here",
+    "flutterwavePublicKey": "flw_pk_test_sample_flutterwave_key_here",
+    "bankName": "Guaranty Trust Bank (GTBank)",
+    "bankAccountName": "Flying Tesla Car Enterprises",
+    "bankAccountNumber": "0123456789",
+    "heroHeadline": "Quality Fish. Sustainable Farming. Reliable Supply.",
+    "heroDescription": "From high-vitality fingerlings and table-size African catfish to modern pond construction and farm setup consultancy across Nigeria.",
+    "aboutMission": "To lead sustainable aquaculture in West Africa by producing disease-resistant fingerlings, premium table fish, and empowering farmers through practical modern fish farming consultancy.",
+    "aboutStory": "Founded by passionate agricultural engineers, Flying Tesla Car has grown from a humble 2-pond setup into a premier modern hatchery and production facility holding over 150,000 fish across concrete, tarpaulin, and earthen facilities.",
+    "aboutPhilosophy": "We prioritize biosecurity, balanced nutrition, water oxygenation, and ethical farming techniques to ensure high feed conversion ratios (FCR) and zero hormone misuse."
+  },
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Table-Size African Catfish (Clarias gariepinus)",
+      "category": "catfish",
+      "species": "Clarias gariepinus / Heterobranchus hybrid",
+      "sizeRange": "1.0kg – 2.5kg per fish",
+      "minOrderQty": 10,
+      "unit": "kg",
+      "priceType": "fixed",
+      "price": 2800,
+      "stockStatus": "available",
+      "availableQty": 4500,
+      "description": "Lively, thick, well-fed African table catfish harvested directly from aerated earthen and concrete ponds. Glistening skin, firm flesh, and zero muddy odor.",
+      "specifications": [
+        "Organically fed with high-protein 42% floating pellets",
+        "Average weight: 1.2kg – 1.8kg each",
+        "Direct live pond-side weigh-in or iced delivery",
+        "Minimum order: 10kg"
+      ],
+      "deliveryInfo": "Live tank transport available across Lagos, Ogun, and Ibadan. Customer farm pickup welcomed.",
+      "images": [
+        "/src/assets/images/product_catfish_illustration_1792237958851.jpg",
+        "/src/assets/images/table_size_african_catfish_1792238068004.jpg"
+      ],
+      "isFeatured": true,
+      "isPublished": true,
+      "createdAt": "2026-03-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-002",
+      "name": "Fresh Nile Tilapia (Oreochromis niloticus)",
+      "category": "tilapia",
+      "species": "Oreochromis niloticus (Nile Tilapia)",
+      "sizeRange": "400g – 900g per fish",
+      "minOrderQty": 5,
+      "unit": "kg",
+      "priceType": "fixed",
+      "price": 3400,
+      "stockStatus": "available",
+      "availableQty": 1800,
+      "description": "Fresh, succulent Nile Tilapia raised in continuous flow-through fresh water ponds. Ruby-silver scales, sweet delicate flavor, ideal for grilling, peppersoup, and hotel kitchens.",
+      "specifications": [
+        "Flow-through fresh pond ecosystem",
+        "High lean protein content and omega-3 fatty acids",
+        "Harvested on order for peak freshness",
+        "Descaled and gutted packaging on request"
+      ],
+      "deliveryInfo": "Chilled in clean food-grade insulated ice crates. Same-day dispatch to restaurants and households.",
+      "images": [
+        "/src/assets/images/product_oyin_fish_1792238368673.jpg",
+        "/src/assets/images/product_tilapia_fish_new_1792238334495.jpg"
+      ],
+      "isFeatured": true,
+      "isPublished": true,
+      "createdAt": "2026-03-02T09:00:00.000Z"
+    },
+    {
+      "id": "prod-003",
+      "name": "High-Vitality Catfish Fingerlings",
+      "category": "fingerlings",
+      "species": "Dutch Clarias Gariepinus (Imported Broodstock F1)",
+      "sizeRange": "3cm – 5cm (4 – 5 weeks old)",
+      "minOrderQty": 1000,
+      "unit": "1,000 pcs",
+      "priceType": "fixed",
+      "price": 35000,
+      "stockStatus": "available",
+      "availableQty": 60000,
+      "description": "Vigorous, actively feeding fingerlings bred from certified pedigree broodstocks. Dewormed, graded for uniform size to eliminate cannibalism, with high survival rate (>95%).",
+      "specifications": [
+        "Uniformly sorted in our indoor recirculating nursery",
+        "High disease resistance and rapid appetite",
+        "Treated with prophylactic salt and biosecurity baths",
+        "Oxygen-bagged for up to 24-hour inter-state journeys"
+      ],
+      "deliveryInfo": "Packaged in oxygenated transparent polybags (500–1,000 pcs per bag). Nationwide bus/logistics delivery available.",
+      "images": [
+        "/src/assets/images/product_fingerlings_nursery_1791630333808.jpg"
+      ],
+      "isFeatured": true,
+      "isPublished": true,
+      "createdAt": "2026-03-03T10:00:00.000Z"
+    },
+    {
+      "id": "prod-004",
+      "name": "Sturdy Catfish Juveniles (Shooter Grade)",
+      "category": "fingerlings",
+      "species": "Clarias gariepinus / Heterobranchus longifilis",
+      "sizeRange": "7cm – 10cm (7 – 8 weeks old)",
+      "minOrderQty": 500,
+      "unit": "500 pcs",
+      "priceType": "fixed",
+      "price": 30000,
+      "stockStatus": "available",
+      "availableQty": 25000,
+      "description": "Hardy juveniles past the delicate nursing stage. Ready for direct stocking into concrete, tarpaulin, or earthen grow-out ponds with negligible mortality risk.",
+      "specifications": [
+        "Average weight: 8g – 15g each",
+        "Already trained on 1.5mm – 2mm floating pellets",
+        "Rigorous 3-tier grading before packaging",
+        "Recommended for rapid 4-month table-size turnaround"
+      ],
+      "deliveryInfo": "Special oxygen bags with water conditioner. Safe delivery across South-West and South-South regions.",
+      "images": [
+        "/src/assets/images/product_fingerlings_nursery_1791630333808.jpg"
+      ],
+      "isFeatured": false,
+      "isPublished": true,
+      "createdAt": "2026-03-04T11:00:00.000Z"
+    },
+    {
+      "id": "prod-005",
+      "name": "Traditional Oven-Smoked Dry Catfish",
+      "category": "processed",
+      "species": "Clarias gariepinus",
+      "sizeRange": "Pack of 5 large pieces (Approx 1kg dry weight)",
+      "minOrderQty": 2,
+      "unit": "pack (1kg)",
+      "priceType": "fixed",
+      "price": 8500,
+      "stockStatus": "available",
+      "availableQty": 320,
+      "description": "Hygienically cleaned and slowly kiln-smoked over aromatic fruitwood and charcoal without sand, bitter soot, or chemical preservatives. Long shelf life, vacuum-sealed.",
+      "specifications": [
+        "100% sand-free and bitter soot-free smoking chamber",
+        "Retains rich natural fish oils and aroma",
+        "Vacuum-sealed packaging, shelf stable up to 6 months",
+        "NAFDAC compliant standards for local consumption & export"
+      ],
+      "deliveryInfo": "Delivered nationwide via courier dispatch or pickup at our farm offices.",
+      "images": [
+        "/src/assets/images/product_catfish_fresh_1791630312114.jpg"
+      ],
+      "isFeatured": true,
+      "isPublished": true,
+      "createdAt": "2026-03-05T12:00:00.000Z"
+    },
+    {
+      "id": "prod-006",
+      "name": "High-Protein Floating Fish Feed (Extruded Pellets)",
+      "category": "feed",
+      "species": "Aquaculture Growth Formula",
+      "sizeRange": "2mm Starter & 4mm Grower Pellets",
+      "minOrderQty": 1,
+      "unit": "bag (15kg)",
+      "priceType": "fixed",
+      "price": 21500,
+      "stockStatus": "available",
+      "availableQty": 150,
+      "description": "Premium balanced extruded floating aquafeed packed with fish meal, spirulina, and essential amino acids for optimal Feed Conversion Ratio (FCR 1:1.1).",
+      "specifications": [
+        "Crude Protein: 45% (Starter) / 42% (Grower)",
+        "Extruded floating buoyancy > 15 minutes",
+        "Fortified with Vitamin C and digestive enzymes",
+        "Minimal water fouling and low waste discharge"
+      ],
+      "deliveryInfo": "Sold in 15kg moisture-proof woven bags. Bulk pallet discounts available.",
+      "images": [
+        "/src/assets/images/hero_golden_fish_pond_1792236669262.jpg"
+      ],
+      "isFeatured": false,
+      "isPublished": true,
+      "createdAt": "2026-03-06T13:00:00.000Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "serv-001",
+      "name": "Fish Farm Setup & Master Planning",
+      "slug": "farm-setup-planning",
+      "category": "Engineering & Setup",
+      "description": "End-to-end site survey, water source assessment, soil suitability testing, and hydraulic layout for scalable aquaculture facilities.",
+      "longDescription": "Whether converting personal land or developing a 10-acre commercial aquaculture park, our senior farm engineers design optimized layouts that minimize pumping costs, guarantee flood safety, and streamline daily operational workflows.",
+      "image": "/src/assets/images/service_pond_construction_1791630345398.jpg",
+      "benefits": [
+        "Detailed architectural 2D/3D civil blueprint",
+        "Water flow hydraulics and automated drainage schematics",
+        "Solar and diesel backup pumping calculations",
+        "Phased capital budget and 3-year return on investment forecast"
+      ],
+      "requirements": [
+        "Land location details",
+        "Land dimensions or survey plan",
+        "Intended production target (e.g., 5 tons/cycle)"
+      ],
+      "pricingType": "quote",
+      "startingPrice": 150000,
+      "estimatedDuration": "1 to 2 weeks for design & feasibility report",
+      "isPublished": true
+    },
+    {
+      "id": "serv-002",
+      "name": "Pond Construction (Earthen, Tarpaulin & Concrete)",
+      "slug": "pond-construction",
+      "category": "Construction",
+      "description": "Turnkey construction of durable heavy-duty tarpaulin tanks, reinforced concrete ponds, and commercial earthen ponds with centralized drainage.",
+      "longDescription": "We build leak-proof, crack-resistant aquaculture structures built to withstand tropical environmental conditions. Our team handles excavation, civil reinforcement, plumbing manifolds, bottom drain valves, and surface aeration mounts.",
+      "image": "/src/assets/images/service_pond_construction_1791630345398.jpg",
+      "benefits": [
+        "Anti-seepage guaranteed construction with 500gsm+ tarpaulin or vibration-compacted concrete",
+        "Central sump drainage design for 5-minute sediment flushing",
+        "Overflow safety discharge channels for heavy rainy seasons",
+        "6-month structural warranty on all built ponds"
+      ],
+      "requirements": [
+        "Excavation site access",
+        "Available water source (borehole/river)"
+      ],
+      "pricingType": "quote",
+      "startingPrice": 250000,
+      "estimatedDuration": "2 to 4 weeks depending on pond count",
+      "isPublished": true
+    },
+    {
+      "id": "serv-003",
+      "name": "Practical Aquaculture Training & Hatchery Apprenticeship",
+      "slug": "aquaculture-training",
+      "category": "Training",
+      "description": "Hands-on practical training covering broodstock selection, hormone injection, egg stripping, nursery management, water parameters, and feed formulation.",
+      "longDescription": "Step into our live hatchery tanks and gain real practical competence. You will personally handle broodstock fish, administer pituitary/ovaprim extracts, manage incubation trays, feed artemia, and troubleshoot cannibalism and fungal blooms.",
+      "image": "/src/assets/images/product_fingerlings_nursery_1791630333808.jpg",
+      "benefits": [
+        "100% practical live hatchery exposure (no theoretical fluff)",
+        "Comprehensive manual and chemical dosage reference guide",
+        "Direct mentorship access for your first 2 breeding batches",
+        "Official Certificate of Aquaculture Competence"
+      ],
+      "requirements": [
+        "Open to aspiring farm owners, farm managers, and students"
+      ],
+      "pricingType": "fixed",
+      "startingPrice": 65000,
+      "estimatedDuration": "3-day intensive weekend or 2-week full immersion",
+      "isPublished": true
+    },
+    {
+      "id": "serv-004",
+      "name": "Farm Management Support & On-Site Audit",
+      "slug": "farm-management-audit",
+      "category": "Consultancy",
+      "description": "Troubleshooting low growth rates, high mortality, poor Feed Conversion Ratio (FCR), and water quality degradation on active fish farms.",
+      "longDescription": "If your fish are not growing to 1kg within 4-5 months, or if you are losing fingerlings unexpectedly, our specialist veterinarians and aquaculturists conduct on-site diagnostic audits to optimize feeding schedules, biosecurity, and water parameters.",
+      "image": "/src/assets/images/hero_golden_fish_pond_1792236669262.jpg",
+      "benefits": [
+        "Multi-parameter water analysis (Dissolved Oxygen, pH, Ammonia, Nitrite, Salinity)",
+        "Parasite and pathology microscopic screening",
+        "Feed management recalibration to cut production cost by up to 25%",
+        "Actionable written turnaround protocol within 48 hours"
+      ],
+      "requirements": [
+        "Accessible operating fish farm in South-West Nigeria"
+      ],
+      "pricingType": "quote",
+      "startingPrice": 85000,
+      "estimatedDuration": "1 full day on-site + 30 days follow-up monitoring",
+      "isPublished": true
+    },
+    {
+      "id": "serv-005",
+      "name": "Bulk Fish Supply & Corporate Off-Take Contracts",
+      "slug": "bulk-fish-supply",
+      "category": "Wholesale & Supply",
+      "description": "Reliable weekly or monthly delivery of live or processed catfish and tilapia to hotels, restaurants, boarding schools, and market associations.",
+      "longDescription": "Never experience stockout disappointments again. We partner with commercial buyers on guaranteed volume contracts with standardized sizing, transparent scale weighing, and scheduled temperature-controlled deliveries.",
+      "image": "/src/assets/images/product_catfish_fresh_1791630312114.jpg",
+      "benefits": [
+        "Guaranteed volume supply even during festive peak seasons",
+        "Strict weight-calibrated batches (e.g. strict 1.2kg – 1.5kg range)",
+        "Flexible credit terms for vetted institutional clients",
+        "Direct farm-gate wholesale price advantage"
+      ],
+      "requirements": [
+        "Minimum order 100kg per delivery cycle"
+      ],
+      "pricingType": "quote",
+      "startingPrice": 0,
+      "estimatedDuration": "Scheduled recurring delivery cycles",
+      "isPublished": true
+    }
+  ],
+  "enquiries": [
+    {
+      "fullName": "Test Farmer",
+      "phone": "+2348011223344",
+      "message": "Testing enquiry",
+      "id": "ENQ-2026-9560",
+      "status": "new",
+      "createdAt": "2026-10-10T11:34:08.568Z"
+    },
+    {
+      "id": "ENQ-2026-1001",
+      "fullName": "Engr. Babatunde Adeyemi",
+      "phone": "+234 802 345 6789",
+      "email": "babatunde.adeyemi@primeagric.ng",
+      "companyOrFarm": "PrimeAgric Ventures",
+      "enquiryType": "bulk_supply",
+      "productId": "prod-001",
+      "productName": "Table-Size African Catfish (Clarias gariepinus)",
+      "quantityRequired": "500 kg",
+      "preferredDate": "2026-10-25",
+      "location": "Victoria Island, Lagos",
+      "budget": "₦1,400,000",
+      "message": "We operate three hotel restaurants on the island and require a consistent weekly supply of 500kg table catfish. Please confirm transport availability and weigh-in arrangements.",
+      "preferredContactMethod": "whatsapp",
+      "status": "contacted",
+      "internalNotes": "Contacted Babatunde via WhatsApp. Scheduled sample batch delivery for next Tuesday.",
+      "followUpDate": "2026-10-15",
+      "createdAt": "2026-10-08T09:30:00.000Z"
+    },
+    {
+      "id": "ENQ-2026-1002",
+      "fullName": "Mrs. Chidinma Okafor",
+      "phone": "+234 814 567 8901",
+      "email": "chidinma.okafor@gmail.com",
+      "companyOrFarm": "Greenfields Homestead",
+      "enquiryType": "product",
+      "productId": "prod-003",
+      "productName": "High-Vitality Catfish Fingerlings",
+      "quantityRequired": "5,000 pcs",
+      "preferredDate": "2026-10-20",
+      "location": "Abeokuta, Ogun State",
+      "budget": "₦180,000",
+      "message": "Starting my 2 tarpaulin ponds this month. Need 5,000 fast-growing fingerlings oxygen-bagged for transport to Abeokuta.",
+      "preferredContactMethod": "phone",
+      "status": "quotation_sent",
+      "internalNotes": "Quotation sent via SMS and WhatsApp. Awaiting confirmation of pond water conditioning.",
+      "followUpDate": "2026-10-14",
+      "createdAt": "2026-10-09T14:15:00.000Z"
+    }
+  ],
+  "serviceRequests": [
+    {
+      "id": "SRV-2026-2001",
+      "fullName": "Dr. Kunle Adeleke",
+      "phone": "+234 805 123 4567",
+      "email": "k.adeleke@medicare.org",
+      "location": "Ikorodu, Lagos State",
+      "serviceId": "serv-002",
+      "serviceName": "Pond Construction (Earthen, Tarpaulin & Concrete)",
+      "farmSizeOrCapacity": "6 Concrete Ponds (30,000 fish total target)",
+      "pondType": "concrete",
+      "preferredDate": "2026-11-01",
+      "budget": "₦3,500,000",
+      "projectDescription": "We have 2 plots of dry land in Ikorodu with an industrial borehole already drilled. We need complete civil excavation, concrete casting, plumbing discharge valves, and overhead tank piping for a 30,000 capacity catfish setup.",
+      "status": "Under Review",
+      "internalNotes": "Site inspection booked with Chief Engineer for Friday.",
+      "createdAt": "2026-10-07T11:00:00.000Z"
+    },
+    {
+      "id": "SRV-2026-2002",
+      "fullName": "Blessing Danjuma",
+      "phone": "+234 809 876 5432",
+      "email": "blessing.danjuma@yahoo.com",
+      "location": "Sagamu, Ogun State",
+      "serviceId": "serv-003",
+      "serviceName": "Practical Aquaculture Training & Hatchery Apprenticeship",
+      "farmSizeOrCapacity": "Individual Professional Trainee",
+      "pondType": "new_site",
+      "preferredDate": "2026-10-28",
+      "budget": "₦65,000",
+      "projectDescription": "Interested in the 3-day intensive hatchery management workshop to learn artificial breeding and fingerling nursing.",
+      "status": "Approved",
+      "internalNotes": "Payment verified. Trainee manual prepared.",
+      "createdAt": "2026-10-09T16:45:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-2026-3001",
+      "customerName": "Chief Emmanuel Nwosu",
+      "customerPhone": "+234 802 999 1122",
+      "customerEmail": "nwosu.investments@gmail.com",
+      "deliveryType": "farm_pickup",
+      "deliveryAddress": "Farm Gate Pickup Station, Epe Hub",
+      "deliveryState": "Lagos",
+      "orderType": "online_order",
+      "items": [
+        {
+          "productId": "prod-001",
+          "productName": "Table-Size African Catfish (Clarias gariepinus)",
+          "unit": "kg",
+          "quantity": 50,
+          "unitPrice": 2800,
+          "subtotal": 140000
+        },
+        {
+          "productId": "prod-005",
+          "productName": "Traditional Oven-Smoked Dry Catfish",
+          "unit": "pack (1kg)",
+          "quantity": 4,
+          "unitPrice": 8500,
+          "subtotal": 34000
+        }
+      ],
+      "subtotal": 174000,
+      "deliveryFee": 0,
+      "totalAmount": 174000,
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "Paid",
+      "orderStatus": "Ready for Collection",
+      "customerNotes": "Will arrive with pickup truck by 10 AM Saturday.",
+      "internalNotes": "Weighing verified. Fish placed in holding holding aeration tank.",
+      "createdAt": "2026-10-09T10:20:00.000Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-001",
+      "clientName": "Alhaji Mustapha Bello",
+      "clientRole": "Commercial Fish Farmer",
+      "farmOrLocation": "Bello Agric Ventures, Ibadan",
+      "content": "We stocked 20,000 fingerlings from AquaHarvest in May. The uniformity was incredible—we recorded under 4% mortality and harvested an average weight of 1.4kg at 18 weeks. Their broodstock genetics are genuinely superior.",
+      "rating": 5,
+      "date": "August 2026",
+      "isApproved": true
+    },
+    {
+      "id": "test-002",
+      "clientName": "Mrs. Funke Balogun",
+      "clientRole": "Executive Chef & Procurement Director",
+      "farmOrLocation": "Ocean View Dining Lounge, Lekki Phase 1",
+      "content": "Fresh, firm, and completely free of that muddy pond taste that ruins catfish pepper soup. Their scheduled delivery is punctual and our patrons frequently compliment the quality of the fish.",
+      "rating": 5,
+      "date": "September 2026",
+      "isApproved": true
+    },
+    {
+      "id": "test-003",
+      "clientName": "Samuel Ogundipe",
+      "clientRole": "Farm Owner & New Entrant",
+      "farmOrLocation": "Harmony Ponds, Epe",
+      "content": "AquaHarvest constructed our 4 tarpaulin nursery tanks and audited our water flow system. Their practical guidance saved us millions in avoidable feed waste and piping blunders.",
+      "rating": 5,
+      "date": "October 2026",
+      "isApproved": true
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-001",
+      "category": "Orders & Supply",
+      "question": "What is the minimum order quantity (MOQ) for live table catfish and fingerlings?",
+      "answer": "For live table-size catfish and tilapia, our minimum order is 10kg at the farm gate or 50kg for refrigerated/live tank delivery. For hatchery stock, fingerlings have a minimum order of 1,000 pieces, while shooter juveniles have a minimum order of 500 pieces."
+    },
+    {
+      "id": "faq-002",
+      "category": "Logistics & Packaging",
+      "question": "How do you transport delicate fingerlings across other states without high mortality?",
+      "answer": "We condition all fingerlings for 24 hours prior to travel (stopping feeding so digestive tracts are empty), treat them with prophylactic salt, and pack them in heavy-gauge double polyethylene bags filled with pure medical-grade oxygen. This guarantees safe transit for up to 24 hours nationwide."
+    },
+    {
+      "id": "faq-003",
+      "category": "Services & Setup",
+      "question": "Can your team travel to my state to construct ponds or assess my farm?",
+      "answer": "Yes! Our engineering and consultancy team executes pond construction and farm setup projects across all South-West, South-South, and North-Central states. We conduct preliminary site analysis via satellite and site media, followed by mobilization of our civil technical crew."
+    },
+    {
+      "id": "faq-004",
+      "category": "Payment & Checkout",
+      "question": "How do I pay for my order or service request?",
+      "answer": "You can choose between submitting a quotation request for personalized invoice discussion, direct bank transfer to our verified corporate bank account, or secure online checkout (Paystack/Flutterwave). We verify all bank transfers swiftly and issue formal branded receipts."
+    },
+    {
+      "id": "faq-005",
+      "category": "Feed & FCR",
+      "question": "What feed conversion ratio (FCR) can I expect with your fingerlings?",
+      "answer": "Under standard water quality conditions (dissolved oxygen > 5mg/L, water temperature 27–31°C, pH 6.8–7.5) and recommended 42%+ crude protein floating feed, our Dutch F1 strain achieves an average FCR of 1:1.05 to 1:1.15."
+    }
+  ]
+}
