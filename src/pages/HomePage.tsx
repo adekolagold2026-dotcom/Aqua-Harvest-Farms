@@ -39,7 +39,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* Background Image with Scrim Overlay */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/src/assets/images/hero_golden_fish_pond_1792236669262.jpg"
+            src="/images/hero_golden_fish_pond_1792236669262.jpg"
             alt={`${settings.businessName || 'Flying Tesla Car'} Commercial Pond`}
             className="w-full h-full object-cover object-center brightness-70"
             referrerPolicy="no-referrer"
@@ -168,7 +168,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="relative">
             <div className="aspect-4/3 rounded-xl overflow-hidden shadow-lg border border-slate-200">
               <img
-                src="/src/assets/images/golden_farm_facilities_1792238052565.jpg"
+                src="/images/golden_farm_facilities_1792238052565.jpg"
                 alt={`${settings.businessName || 'Flying Tesla Car'} commercial raceway ponds and facilities`}
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
@@ -210,7 +210,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 onClick={() => onNavigate('product-detail', product.id)}
               >
                 <img
-                  src={product.images[0] || '/src/assets/images/product_catfish_fresh_1791630312114.jpg'}
+                  src={product.images[0] || '/images/product_catfish_fresh_1791630312114.jpg'}
                   alt={product.name}
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300"
                   referrerPolicy="no-referrer"

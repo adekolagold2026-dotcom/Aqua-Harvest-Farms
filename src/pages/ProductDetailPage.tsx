@@ -74,7 +74,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
         <div className="lg:col-span-7 space-y-4">
           <div className="aspect-4/3 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 shadow-xs">
             <img
-              src={product.images[0] || '/src/assets/images/product_catfish_fresh_1791630312114.jpg'}
+              src={product.images[0] || '/images/product_catfish_fresh_1791630312114.jpg'}
               alt={product.name}
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"

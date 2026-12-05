@@ -57,7 +57,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ settings, onNavigate, onOp
 
         <div className="aspect-4/3 rounded-2xl overflow-hidden shadow-md border border-slate-200">
           <img
-            src="/src/assets/images/golden_farm_facilities_1792238052565.jpg"
+            src="/images/golden_farm_facilities_1792238052565.jpg"
             alt={`${settings.businessName || 'Flying Tesla Car'} commercial raceway ponds and facilities`}
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"

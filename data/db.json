@@ -44,8 +44,8 @@
       ],
       "deliveryInfo": "Live tank transport available across Lagos, Ogun, and Ibadan. Customer farm pickup welcomed.",
       "images": [
-        "/src/assets/images/product_catfish_illustration_1792237958851.jpg",
-        "/src/assets/images/table_size_african_catfish_1792238068004.jpg"
+        "/images/product_catfish_illustration_1792237958851.jpg",
+        "/images/table_size_african_catfish_1792238068004.jpg"
       ],
       "isFeatured": true,
       "isPublished": true,
@@ -72,8 +72,8 @@
       ],
       "deliveryInfo": "Chilled in clean food-grade insulated ice crates. Same-day dispatch to restaurants and households.",
       "images": [
-        "/src/assets/images/product_oyin_fish_1792238368673.jpg",
-        "/src/assets/images/product_tilapia_fish_new_1792238334495.jpg"
+        "/images/product_oyin_fish_1792238368673.jpg",
+        "/images/product_tilapia_fish_new_1792238334495.jpg"
       ],
       "isFeatured": true,
       "isPublished": true,
@@ -100,7 +100,7 @@
       ],
       "deliveryInfo": "Packaged in oxygenated transparent polybags (500–1,000 pcs per bag). Nationwide bus/logistics delivery available.",
       "images": [
-        "/src/assets/images/product_fingerlings_nursery_1791630333808.jpg"
+        "/images/product_fingerlings_nursery_1791630333808.jpg"
       ],
       "isFeatured": true,
       "isPublished": true,
@@ -127,7 +127,7 @@
       ],
       "deliveryInfo": "Special oxygen bags with water conditioner. Safe delivery across South-West and South-South regions.",
       "images": [
-        "/src/assets/images/product_fingerlings_nursery_1791630333808.jpg"
+        "/images/product_fingerlings_nursery_1791630333808.jpg"
       ],
       "isFeatured": false,
       "isPublished": true,
@@ -154,7 +154,7 @@
       ],
       "deliveryInfo": "Delivered nationwide via courier dispatch or pickup at our farm offices.",
       "images": [
-        "/src/assets/images/product_catfish_fresh_1791630312114.jpg"
+        "/images/product_catfish_fresh_1791630312114.jpg"
       ],
       "isFeatured": true,
       "isPublished": true,
@@ -181,7 +181,7 @@
       ],
       "deliveryInfo": "Sold in 15kg moisture-proof woven bags. Bulk pallet discounts available.",
       "images": [
-        "/src/assets/images/hero_golden_fish_pond_1792236669262.jpg"
+        "/images/hero_golden_fish_pond_1792236669262.jpg"
       ],
       "isFeatured": false,
       "isPublished": true,
@@ -196,7 +196,7 @@
       "category": "Engineering & Setup",
       "description": "End-to-end site survey, water source assessment, soil suitability testing, and hydraulic layout for scalable aquaculture facilities.",
       "longDescription": "Whether converting personal land or developing a 10-acre commercial aquaculture park, our senior farm engineers design optimized layouts that minimize pumping costs, guarantee flood safety, and streamline daily operational workflows.",
-      "image": "/src/assets/images/service_pond_construction_1791630345398.jpg",
+      "image": "/images/service_pond_construction_1791630345398.jpg",
       "benefits": [
         "Detailed architectural 2D/3D civil blueprint",
         "Water flow hydraulics and automated drainage schematics",
@@ -220,7 +220,7 @@
       "category": "Construction",
       "description": "Turnkey construction of durable heavy-duty tarpaulin tanks, reinforced concrete ponds, and commercial earthen ponds with centralized drainage.",
       "longDescription": "We build leak-proof, crack-resistant aquaculture structures built to withstand tropical environmental conditions. Our team handles excavation, civil reinforcement, plumbing manifolds, bottom drain valves, and surface aeration mounts.",
-      "image": "/src/assets/images/service_pond_construction_1791630345398.jpg",
+      "image": "/images/service_pond_construction_1791630345398.jpg",
       "benefits": [
         "Anti-seepage guaranteed construction with 500gsm+ tarpaulin or vibration-compacted concrete",
         "Central sump drainage design for 5-minute sediment flushing",
@@ -243,7 +243,7 @@
       "category": "Training",
       "description": "Hands-on practical training covering broodstock selection, hormone injection, egg stripping, nursery management, water parameters, and feed formulation.",
       "longDescription": "Step into our live hatchery tanks and gain real practical competence. You will personally handle broodstock fish, administer pituitary/ovaprim extracts, manage incubation trays, feed artemia, and troubleshoot cannibalism and fungal blooms.",
-      "image": "/src/assets/images/product_fingerlings_nursery_1791630333808.jpg",
+      "image": "/images/product_fingerlings_nursery_1791630333808.jpg",
       "benefits": [
         "100% practical live hatchery exposure (no theoretical fluff)",
         "Comprehensive manual and chemical dosage reference guide",
@@ -265,7 +265,7 @@
       "category": "Consultancy",
       "description": "Troubleshooting low growth rates, high mortality, poor Feed Conversion Ratio (FCR), and water quality degradation on active fish farms.",
       "longDescription": "If your fish are not growing to 1kg within 4-5 months, or if you are losing fingerlings unexpectedly, our specialist veterinarians and aquaculturists conduct on-site diagnostic audits to optimize feeding schedules, biosecurity, and water parameters.",
-      "image": "/src/assets/images/hero_golden_fish_pond_1792236669262.jpg",
+      "image": "/images/hero_golden_fish_pond_1792236669262.jpg",
       "benefits": [
         "Multi-parameter water analysis (Dissolved Oxygen, pH, Ammonia, Nitrite, Salinity)",
         "Parasite and pathology microscopic screening",
@@ -287,7 +287,7 @@
       "category": "Wholesale & Supply",
       "description": "Reliable weekly or monthly delivery of live or processed catfish and tilapia to hotels, restaurants, boarding schools, and market associations.",
       "longDescription": "Never experience stockout disappointments again. We partner with commercial buyers on guaranteed volume contracts with standardized sizing, transparent scale weighing, and scheduled temperature-controlled deliveries.",
-      "image": "/src/assets/images/product_catfish_fresh_1791630312114.jpg",
+      "image": "/images/product_catfish_fresh_1791630312114.jpg",
       "benefits": [
         "Guaranteed volume supply even during festive peak seasons",
         "Strict weight-calibrated batches (e.g. strict 1.2kg – 1.5kg range)",

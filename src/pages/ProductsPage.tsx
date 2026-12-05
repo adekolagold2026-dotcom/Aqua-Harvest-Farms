@@ -175,7 +175,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
                   onClick={() => onNavigate('product-detail', product.id)}
                 >
                   <img
-                    src={product.images[0] || '/src/assets/images/product_catfish_fresh_1791630312114.jpg'}
+                    src={product.images[0] || '/images/product_catfish_fresh_1791630312114.jpg'}
                     alt={product.name}
                     className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300"
                     referrerPolicy="no-referrer"

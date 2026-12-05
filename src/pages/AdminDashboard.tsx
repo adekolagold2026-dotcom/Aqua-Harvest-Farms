@@ -561,7 +561,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       description: '',
                       specifications: [],
                       deliveryInfo: 'Pond pickup and refrigerated logistics available.',
-                      images: ['/src/assets/images/product_catfish_fresh_1791630312114.jpg'],
+                      images: ['/images/product_catfish_fresh_1791630312114.jpg'],
                       isFeatured: false,
                       isPublished: true
                     })
